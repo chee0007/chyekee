@@ -138,8 +138,14 @@ a { color: var(--red); text-underline-offset: 0.2em; }
 .product-photo img { width: 100%; }
 .credit { margin-top: 1rem; font-size: 1rem; color: var(--ink-soft); }
 
+/* Dishes */
+.shade { background: var(--soy); }
+.dishes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 1rem; }
+.dishes img { width: 100%; margin-bottom: 0.75rem; }
+.dishes h3 { font-size: 1.1875rem; margin-bottom: 0.25rem; }
+.dishes p { font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
+
 /* How it's made */
-.making { background: var(--soy); }
 .steps { counter-reset: step; display: grid; gap: 1.75rem; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 3rem 1fr; column-gap: 0.75rem; }
 .steps li::before {
@@ -200,14 +206,14 @@ a { color: var(--red); text-underline-offset: 0.2em; }
 @media (min-width: 40rem) {
   :root { --gutter: 2rem; --section: 5.5rem; }
   .steps { grid-template-columns: 1fr 1fr; gap: 2.25rem 2rem; }
-  .products { display: grid; grid-template-columns: 1fr 1fr; }
-  .product { padding: 1.75rem; }
-  .product:nth-child(even) { padding-left: 0; border-right: 1px solid var(--rule); }
-  .product:nth-child(odd) { padding-right: 0; }
+  .products { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+  .product { padding: 2rem 0; }
   .product-photo { align-content: start; }
-  .product-photo:first-child { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; padding-inline: 0; }
   .photo-row { grid-template-columns: 1fr 1fr; }
   .photo-row picture:first-child { grid-column: 1 / -1; }
+  .dishes { gap: 2.5rem 2rem; }
+  .dishes h3 { font-size: 1.4375rem; }
+  .dishes p { font-size: 1.125rem; }
   .site-footer .wrap { grid-template-columns: auto 1fr auto; align-items: center; gap: 1.5rem; }
 }
 
@@ -229,10 +235,8 @@ a { color: var(--red); text-underline-offset: 0.2em; }
 
   .intro { grid-template-columns: 1fr 1fr; align-items: end; gap: 3rem; margin-bottom: 3.5rem; }
 
-  .products { grid-template-columns: repeat(6, 1fr); column-gap: 2rem; }
-  .product, .product:nth-child(even), .product:nth-child(odd) { grid-column: span 3; padding: 2rem 0; border-right: 0; }
-  .product.product-photo { display: block; grid-column: span 2; }
-  .product-photo img { margin-bottom: 1.25rem; }
+  .products { grid-template-columns: repeat(4, 1fr); column-gap: 1.75rem; }
+  .dishes { grid-template-columns: repeat(3, 1fr); gap: 3rem 1.75rem; }
 
   .steps { grid-template-columns: repeat(4, 1fr); gap: 2.5rem; }
   .steps li { display: block; padding-top: 1.25rem; border-top: 2px solid var(--red); }
