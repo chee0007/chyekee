@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Chye Kee Beancurd</title>
+<!-- Styles are inside this file because it can be shown at any address on the site. -->
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 2rem; box-sizing: border-box;
+         background: #9F1300; color: #FBF6EA; font: 400 1.25rem/1.6 Georgia, serif; }
+  h1 { margin: 0 0 0.5rem; font-size: 2.5rem; font-weight: 500; line-height: 1.15; color: #F2C14E; }
+  p { margin: 0 0 1.5rem; max-width: 28em; }
+  a { color: #FBF6EA; text-underline-offset: 0.2em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>This page does not exist, or it has moved.</p>
+  <p><a id="home" href="/chyekee/">Go to the Chye Kee Beancurd home page</a></p>
+</main>
+<script>
+  // On github.io the site lives under /chyekee/. On its own domain it is at the root.
+  if (!/\.github\.io$/.test(location.hostname)) document.getElementById('home').href = '/';
+</script>
+</body>
+</html>

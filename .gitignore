@@ -1,0 +1,10 @@
+# Private notes: never publish (the wordpress file has home-server details)
+wordpress
+SPECS.md
+PLAN.md
+
+# Local review page
+drafts/
+
+.DS_Store
+*.swp
